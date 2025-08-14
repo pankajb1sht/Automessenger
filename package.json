@@ -1,0 +1,40 @@
+{
+    "name": "automessenger",
+    "version": "1.0.0",
+    "description": "Automated messenger system for dating platforms",
+    "main": "start.js",
+    "scripts": {
+        "start": "node start.js",
+        "operator": "node operator.js",
+        "account": "node account-processor.js",
+        "migrate": "node migrate-db.js",
+        "migrate:legacy": "node run-migrations.js",
+        "migrate:up": "node migrate-db.js up",
+        "migrate:down": "node migrate-db.js down",
+        "migrate:list": "node migrate-db.js list"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "@ulixee/execute-js-plugin": "^2.0.0-alpha.18",
+        "@ulixee/hero": "^2.0.0-alpha.18",
+        "@ulixee/hero-core": "^2.0.0-alpha.18",
+        "@ulixee/hero-playground": "^2.0.0-alpha.33",
+        "@ulixee/net": "^2.0.0-alpha.18",
+        "axios": "^1.3.4",
+        "clipboardy": "^3.0.0",
+        "dotenv": "^16.0.3",
+        "knex": "^3.1.0",
+        "minimist": "^1.2.8",
+        "mysql2": "^3.9.1",
+        "sqlite": "^4.1.2",
+        "sqlite3": "^5.1.7",
+        "uuid": "^9.0.1"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "devDependencies": {
+        "eslint": "^8.56.0",
+        "prettier": "^3.2.4"
+    }
+}
